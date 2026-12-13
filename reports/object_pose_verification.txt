@@ -1,0 +1,26 @@
+Store   : stores/cutlery-arrange-dataset-final
+Spec    : object_pose  (/specs/cutlery_arrangement/object_pose.ttl)
+Episodes: 87
+
+[fork] x=6.600..7.250  y=2.950..3.200  covered 8/9 cells (>= 3 each)
+
+[knife] x=6.600..7.250  y=2.950..3.200  covered 7/9 cells (>= 3 each)
+
+VIOLATION 'fork' cell (i=0, j=2) x=[6.6, 6.816667] y=[3.116667, 3.2] has 1 episode(s); needs at least 3  [spec/object_pose/fork_grid/cell/6]
+VIOLATION 'knife' cell (i=0, j=2) x=[6.6, 6.816667] y=[3.116667, 3.2] has 1 episode(s); needs at least 3  [spec/object_pose/knife_grid/cell/6]
+VIOLATION 'knife' cell (i=1, j=0) x=[6.816667, 7.033333] y=[2.95, 3.033333] has 0 episode(s); needs at least 3  [spec/object_pose/knife_grid/cell/1]
+WARNING   Episode 26: initial position of 'fork' at (6.663612, 2.919691) is outside the required area; it does not count toward coverage  [cutlery-arrange-dataset-final]
+WARNING   Episode 30: initial position of 'knife' at (7.133467, 2.912098) is outside the required area; it does not count toward coverage  [cutlery-arrange-dataset-final]
+WARNING   Episode 37: initial position of 'knife' at (6.799975, 2.920097) is outside the required area; it does not count toward coverage  [cutlery-arrange-dataset-final]
+WARNING   Episode 38: initial position of 'knife' at (6.703735, 2.903059) is outside the required area; it does not count toward coverage  [cutlery-arrange-dataset-final]
+WARNING   Episode 48: initial position of 'knife' at (6.819481, 2.923841) is outside the required area; it does not count toward coverage  [cutlery-arrange-dataset-final]
+WARNING   Episode 55: initial position of 'knife' at (6.727689, 2.919266) is outside the required area; it does not count toward coverage  [cutlery-arrange-dataset-final]
+WARNING   Episode 61: initial position of 'fork' at (6.878371, 3.21399) is outside the required area; it does not count toward coverage  [cutlery-arrange-dataset-final]
+WARNING   Episode 64: initial position of 'fork' at (6.852494, 3.249104) is outside the required area; it does not count toward coverage  [cutlery-arrange-dataset-final]
+
+RESULT: coverage spec NOT met
+
+Findings written to stores/cutlery-arrange-dataset-final/findings/
+Figures written to stores/cutlery-arrange-dataset-final/figures/ (2):
+  stores/cutlery-arrange-dataset-final/figures/object_pose__fork.png
+  stores/cutlery-arrange-dataset-final/figures/object_pose__knife.png
